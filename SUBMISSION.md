@@ -15,14 +15,9 @@
 
 ## 2. Link to the final app
 
-**https://rugilis.github.io/Team-Alpha-project/**
+**https://ugnevanesa.github.io/Team-Alpha-project/**
 
-This link works once the repository owner (Rugilis) turns on GitHub Pages:
-1. Open **Settings**, then **Pages**.
-2. Under **Source**, choose **Deploy from a branch**.
-3. Choose branch **main** and folder **/ (root)**, then **Save**.
-
-The site goes live after 1–2 minutes. Until then, you can play the game by downloading the ZIP and double-clicking `index.html`.
+This is public: anyone with the link can play, with no login. It is published with GitHub Pages from a fork of the team repository. To publish new changes, push them to the team repo, then click **Sync fork** on https://github.com/ugnevanesa/Team-Alpha-project. The site updates within 1–2 minutes.
 
 ## 3. Public GitHub repository
 
