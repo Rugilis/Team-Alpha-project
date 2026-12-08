@@ -14,3 +14,7 @@ Open the URL Vite prints. Use **Start game** for sequential progression or **Cla
 Run `npm run build` to type-check and create the static production build in `dist/`. The game runs without a backend, account or paid API.
 
 The readiness statistics are simulated game mechanics. Captain’s Lessons connect decisions to practical management concepts.
+
+## Play offline
+
+Download `offline/Flight-025.html` and open it in a regular browser. The file includes the game, artwork and styles. It runs without a server or a sign-in. Offline progress is stored separately from any hosted copy.
