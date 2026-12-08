@@ -1,2 +1,16 @@
-# Team-Alpha-project
-University programming project
+# Startup Airlines · Flight 025
+
+A browser-based strategy game about leading a Lithuanian startup across Vilnius, Berlin and Madrid. Resolve 25 employee missions, earn boarding clearance and handle the final departure incidents using a limited action budget.
+
+## Run locally
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the URL Vite prints. Use **Start game** for sequential progression or **Classroom demo** to jump to any terminal. Progress is stored on the current browser and device. Interventions can be dragged or selected using the keyboard. **New shift** restores basic operating resources when they run low.
+
+Run `npm run build` to type-check and create the static production build in `dist/`. The game runs without a backend, account or paid API.
+
+The readiness statistics are simulated game mechanics. Captain’s Lessons connect decisions to practical management concepts.
