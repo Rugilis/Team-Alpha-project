@@ -1,4 +1,4 @@
-// LOCAL ARRIVALS: Flight 3C — game content
+// AIRSIDE: Flight 3C — game content
 // All numbers are simulated game rules, not scientific measurements.
 // Legal examples are simplified for the game; real decisions need local legal advice.
 
@@ -9,63 +9,63 @@ const COUNTRIES = {
 };
 
 const STATS = [
-  { key: "acc", label: "Local staff acceptance", icon: "🤝" },
-  { key: "trust", label: "Customer trust", icon: "💬" },
-  { key: "legal", label: "Legal compliance", icon: "⚖️" },
-  { key: "market", label: "Market position", icon: "📈" },
-  { key: "insight", label: "Cultural insight", icon: "🔍" },
-  { key: "identity", label: "Nordly identity", icon: "🧭" }
+  { key: "acc", label: "Local staff acceptance", icon: "handshake" },
+  { key: "trust", label: "Customer trust", icon: "chat" },
+  { key: "legal", label: "Legal compliance", icon: "scales" },
+  { key: "market", label: "Market position", icon: "chart" },
+  { key: "insight", label: "Cultural insight", icon: "search" },
+  { key: "identity", label: "Nordly identity", icon: "compass" }
 ];
 
 const BASE_STATS = { acc: 35, trust: 35, legal: 40, market: 30, insight: 10, identity: 70 };
 
 const ZONES = [
   {
-    id: 1, name: "Passport Control", icon: "🛂", mechanic: "sort",
+    id: 1, question: "What's around us?", motto: "Map it", name: "Passport Control", icon: "passport", mechanic: "sort",
     theory: "General vs task environment (PESTEL overview)",
     mission: "Map the environment before entering.",
     signs: { JP: "入国審査", DE: "Passkontrolle", BR: "Controle de Passaportes" },
-    badge: { id: "border-scout", name: "Border Scout", icon: "🛂" },
+    badge: { id: "border-scout", name: "Border Scout", icon: "passport" },
     theoryText: "The general environment is made of broad forces that affect every company in a country (PESTEL: Political, Economic, Sociocultural, Technological, Environmental, Legal). The task environment is the specific actors a company deals with directly: customers, competitors, suppliers, partners and regulators. You can often influence the task environment, but you mostly have to adapt to the general one."
   },
   {
-    id: 2, name: "Customs Hall", icon: "🧳", mechanic: "customs",
+    id: 2, question: "How do people behave here?", motto: "Respect it", name: "Customs Hall", icon: "suitcase", mechanic: "customs",
     theory: "PESTEL: sociocultural factors",
     mission: "Discover the sociocultural rules.",
     signs: { JP: "税関", DE: "Zoll", BR: "Alfândega" },
-    badge: { id: "customs-expert", name: "Customs Expert", icon: "🧳" },
+    badge: { id: "customs-expert", name: "Customs Expert", icon: "suitcase" },
     theoryText: "Sociocultural factors are the shared values, habits and expectations in a society: how people show respect, give feedback, build trust, make decisions and treat time. They are tendencies, not rules for every person, but they strongly decide whether a foreign way of working feels acceptable."
   },
   {
-    id: 3, name: "Visa & Legal Office", icon: "📜", mechanic: "stamp",
+    id: 3, question: "What are we allowed to do?", motto: "Obey it", name: "Visa & Legal Office", icon: "scroll", mechanic: "stamp",
     theory: "PESTEL: legal factors",
     mission: "Discover the legal rules that decide what is even allowed.",
     signs: { JP: "法務・ビザ", DE: "Visum & Recht", BR: "Vistos e Jurídico" },
-    badge: { id: "visa-navigator", name: "Visa Navigator", icon: "📜" },
+    badge: { id: "visa-navigator", name: "Visa Navigator", icon: "scroll" },
     theoryText: "Legal factors are the laws and regulations of a country: employment law, data protection, tax and invoicing, health and safety. Unlike cultural habits, they are not optional. A practice that is normal at home can be illegal abroad."
   },
   {
-    id: 4, name: "Control Tower Radar", icon: "📡", mechanic: "radar",
+    id: 4, question: "Who are we competing with?", motto: "Defend it", name: "Control Tower Radar", icon: "radar", mechanic: "radar",
     theory: "Porter's Five Forces in a new market",
     mission: "Read the competitive airspace.",
     signs: { JP: "管制塔", DE: "Kontrollturm", BR: "Torre de Controle" },
-    badge: { id: "radar-commander", name: "Radar Commander", icon: "📡" },
+    badge: { id: "radar-commander", name: "Radar Commander", icon: "radar" },
     theoryText: "Porter's Five Forces explain how attractive a market is: rivalry between competitors, the threat of new entrants, the threat of substitutes, the bargaining power of buyers and the bargaining power of suppliers/partners. The same product can face very different forces in different countries."
   },
   {
-    id: 5, name: "Duty-Free Market", icon: "🛍️", mechanic: "opportunity",
+    id: 5, question: "What can we gain here?", motto: "Win it", name: "Duty-Free Market", icon: "bag", mechanic: "opportunity",
     theory: "Opportunity discovery",
     mission: "Turn local differences into opportunities.",
     signs: { JP: "免税店", DE: "Duty-Free", BR: "Free Shop" },
-    badge: { id: "opportunity-hunter", name: "Opportunity Hunter", icon: "🛍️" },
+    badge: { id: "opportunity-hunter", name: "Opportunity Hunter", icon: "bag" },
     theoryText: "Opportunities come from changes and gaps in the environment: unmet needs, new rules, new technology, habits that competitors ignore. They are discovered by actively searching and by using local knowledge. A good opportunity meets a real local need, fits local rules, and is something the company can actually deliver."
   },
   {
-    id: 6, name: "Runway", icon: "🛬", mechanic: "final",
+    id: 6, question: "Are we ready to land?", motto: "Land it", name: "Runway", icon: "landing", mechanic: "final",
     theory: "All theories combined",
     mission: "Bring Flight 3C in for a smooth landing.",
     signs: { JP: "滑走路", DE: "Landebahn", BR: "Pista" },
-    badge: { id: "captain", name: "Landing Captain", icon: "👩‍✈️" }
+    badge: { id: "captain", name: "Landing Captain", icon: "pilot" }
   }
 ];
 
@@ -970,22 +970,74 @@ const FINAL_CALLS = [
 const FINAL_AP = 10;
 
 const SKILLS = [
-  { id: "env", name: "Environment Scanner", icon: "🛂", zone: 1, text: "You can separate broad forces (PESTEL) from the specific actors you deal with (task environment)." },
-  { id: "culture", name: "Culture Reader", icon: "🧳", zone: 2, text: "You spot sociocultural rules: how respect, feedback, time and trust work locally." },
-  { id: "legal", name: "Legal Navigator", icon: "📜", zone: 3, text: "You check what local law allows before importing a home practice." },
-  { id: "radar", name: "Radar Analyst", icon: "📡", zone: 4, text: "You rate Porter's Five Forces for each new market and respond to the strongest one." },
-  { id: "opp", name: "Opportunity Hunter", icon: "🛍️", zone: 5, text: "You find opportunities in local gaps that meet a need, fit the rules and are doable." },
-  { id: "bridge", name: "Bridge Builder", icon: "🌉", requires: ["culture"], text: "You keep core values and adapt practices, so Nordly is accepted without losing itself." },
-  { id: "listener", name: "Local Listener", icon: "👂", requires: ["env"], text: "You learn local rules by asking locals good questions instead of guessing." }
+  { id: "env", name: "Environment Scanner", icon: "passport", zone: 1, text: "You can separate broad forces (PESTEL) from the specific actors you deal with (task environment)." },
+  { id: "culture", name: "Culture Reader", icon: "suitcase", zone: 2, text: "You spot sociocultural rules: how respect, feedback, time and trust work locally." },
+  { id: "legal", name: "Legal Navigator", icon: "scroll", zone: 3, text: "You check what local law allows before importing a home practice." },
+  { id: "radar", name: "Radar Analyst", icon: "radar", zone: 4, text: "You rate Porter's Five Forces for each new market and respond to the strongest one." },
+  { id: "opp", name: "Opportunity Hunter", icon: "bag", zone: 5, text: "You find opportunities in local gaps that meet a need, fit the rules and are doable." },
+  { id: "bridge", name: "Bridge Builder", icon: "bridge", requires: ["culture"], text: "You keep core values and adapt practices, so Nordly is accepted without losing itself." },
+  { id: "listener", name: "Local Listener", icon: "ear", requires: ["env"], text: "You learn local rules by asking locals good questions instead of guessing." }
 ];
 
 const ACHIEVEMENTS = [
-  { id: "first-stamp", name: "First Stamp", icon: "🛃", text: "Clear your first character." },
-  { id: "perfect", name: "Flawless Landing Card", icon: "💯", text: "Finish a mission with a perfect score." },
-  { id: "listener10", name: "Good Listener", icon: "👂", text: "Ask the best question to 10 characters." },
-  { id: "storm", name: "Storm Chaser", icon: "⛈️", text: "Handle 3 turbulence events." },
-  { id: "pattern", name: "Pattern Breaker", icon: "🧩", text: "Meet all 3 characters who break cultural stereotypes." },
-  { id: "bridge", name: "Bridge Builder", icon: "🌉", text: "Land with Nordly identity at 50+ in every country." },
-  { id: "smooth", name: "Smooth Operator", icon: "🛬", text: "Get a Smooth Landing in all three countries." },
+  { id: "first-stamp", name: "First Stamp", icon: "stamp", text: "Clear your first character." },
+  { id: "perfect", name: "Flawless Landing Card", icon: "perfect", text: "Finish a mission with a perfect score." },
+  { id: "listener10", name: "Good Listener", icon: "ear", text: "Ask the best question to 10 characters." },
+  { id: "storm", name: "Storm Chaser", icon: "storm", text: "Handle 3 turbulence events." },
+  { id: "pattern", name: "Pattern Breaker", icon: "puzzle", text: "Meet all 3 characters who break cultural stereotypes." },
+  { id: "bridge", name: "Bridge Builder", icon: "bridge", text: "Land with Nordly identity at 50+ in every country." },
+  { id: "smooth", name: "Smooth Operator", icon: "landing", text: "Get a Smooth Landing in all three countries." },
   ...ZONES.map(z => ({ id: z.badge.id, name: z.badge.name, icon: z.badge.icon, text: "Complete the " + z.name + "." }))
 ];
+
+// ───────────────────────────── Expansion budget: what the money can buy (one purchase per country)
+const INVESTMENTS = [
+  { id: "advisor", icon: "advisor", name: "Hire a local advisor", cost: 30, fx: { insight: 8, acc: 4 }, perk: "hint",
+    effect: "+8 cultural insight, +4 staff acceptance. Your next mission in this city shows which question a local would ask.",
+    theory: "Opportunity discovery: insiders spot local gaps faster than outsiders." },
+  { id: "translate", icon: "translate", name: "Translate & localise materials", cost: 20, fx: { acc: 5, trust: 5 },
+    effect: "+5 staff acceptance, +5 customer trust.",
+    theory: "PESTEL · sociocultural: language and tone signal respect." },
+  { id: "legal", icon: "scales", name: "Legal & compliance review", cost: 25, fx: { legal: 10 }, perk: "legalShield",
+    effect: "+10 legal compliance. The next turbulence event in this city can't hit twice as hard.",
+    theory: "PESTEL · legal: check local law before importing a home practice." },
+  { id: "research", icon: "search", name: "Market research sprint", cost: 20, fx: { insight: 12, market: 3 },
+    effect: "+12 cultural insight (clears the fog), +3 market position.",
+    theory: "General vs task environment: scan before you act." },
+  { id: "partner", icon: "partner", name: "Local partnership", cost: 40, fx: { trust: 10, market: 6 },
+    effect: "+10 customer trust, +6 market position: a partner softens rivalry and new-entrant pressure.",
+    theory: "Porter's Five Forces: alliances reduce competitive pressure." },
+  { id: "reserve", icon: "reserve", name: "Crisis reserve", cost: 15, fx: {}, perk: "reserve",
+    effect: "Pays the next turbulence response in this city automatically.",
+    theory: "Task environment: be ready for actors you can't control." }
+];
+
+// ───────────────────────────── Terminal announcements (every 3 minutes while music is on)
+// Placeholders: {city} current destination, {zone} next zone, {gate} gate number, {done} rules discovered
+const ANNOUNCEMENTS = [
+  "Ladies and gentlemen, this is the final call for passengers on Flight 3C to {city}. Please proceed immediately to gate {gate}.",
+  "Flight 3C to {city} is now boarding at gate {gate}. Passengers in group A, please have your boarding passes ready.",
+  "Passengers are reminded not to leave baggage unattended. Unattended baggage may be removed and destroyed.",
+  "Will passenger Nordly, travelling to {city}, please return to the {zone}. Passenger Nordly to the {zone}, please.",
+  "Attention please. Flight 3C to {city} is delayed while the crew checks local rules. We apologise for any inconvenience.",
+  "This is a security announcement. Please keep your personal belongings with you at all times.",
+  "Good afternoon. Passengers for Flight 3C are kindly requested to have their passports and landing cards ready for inspection.",
+  "Attention all passengers. The {zone} is now open. Please follow the signs and listen to the locals.",
+  "Ladies and gentlemen, Flight 3C has discovered {done} of 25 local rules. Thank you for flying curiously.",
+  "This is a gate change announcement. Flight 3C to {city} will now depart from gate {gate}.",
+  "Passengers are reminded that smoking is not permitted anywhere in the terminal.",
+  "Welcome to the terminal. Free wifi is available throughout the building. Please remember: adapt your practices, keep your values.",
+  "Would the passenger who left a laptop at the {zone} security checkpoint please contact the information desk.",
+  "Last call. The duty-free market closes for Flight 3C passengers in ten minutes. Please make your final purchases."
+];
+
+// ───────────────────────────── Cabin-crew congratulations, one per zone
+// Placeholders: {city} city of the character you just cleared, {next} next zone name
+const CREW_MESSAGES = {
+  1: "Ladies and gentlemen, on behalf of the whole crew, congratulations! You have cleared Passport Control, with your final stamp in {city}. You asked “What's around us?” and mapped the general and task environment, the first step of every safe landing. Please remain seated while we prepare your next zone: {next}.",
+  2: "Ladies and gentlemen, the captain has switched off the seatbelt sign: the Customs Hall is cleared! In {city} and beyond you asked “How do people behave here?” and learned which practices to adapt and which values to keep. Please collect your belongings and proceed to {next}.",
+  3: "Good news from the cabin: the Visa & Legal Office has stamped every document. You answered “What are we allowed to do?” before importing home habits, and that is exactly how compliant companies land. Your connecting zone, {next}, is now boarding.",
+  4: "Ladies and gentlemen, the control tower confirms clear skies. You read all five forces on the radar and answered “Who are we competing with?” with confidence, finishing in {city}. Please fasten your seatbelts for {next}.",
+  5: "Congratulations from all of us on board! The Duty-Free Market is cleared. You asked “What can we gain here?” and found real local opportunities: needed, allowed and doable. The runway lights are on: please proceed to {next}.",
+  6: "Ladies and gentlemen, welcome to your destination! Flight 3C has landed. You asked “Are we ready to land?” and brought Nordly in across three cultures. On behalf of the captain and crew, thank you for flying curiously, and we hope to see you on your next expansion."
+};

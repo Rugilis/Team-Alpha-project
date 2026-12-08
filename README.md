@@ -1,6 +1,8 @@
-# LOCAL ARRIVALS: Flight 3C
+# AIRSIDE: Flight 3C
 
 *Know the customs before you land.*
+
+AIRSIDE is a tactile airport-terminal strategy game and business diagnostic tool that helps expanding teams stress-test their operating habits against unspoken local norms and export actionable market-entry briefs.
 
 University programming project (Team Alpha). An airport-themed strategy game that helps a company entering a new country spot the **local cultural, legal and market rules** that decide whether its way of working is accepted.
 
@@ -31,14 +33,21 @@ The game ends with Nordly's **Local Landing Playbook**: a per-country checklist 
 - 6 statistics per country (staff acceptance, customer trust, legal compliance, market position, cultural insight, Nordly identity)
 - Fog that lifts as cultural insight grows; airport signs that translate as zones are cleared
 - Live arrivals board, landing-card collection, skill tree, achievements, random turbulence events
-- Sound effects and music (generated in the browser), save/continue, restart, desktop and mobile layouts
+- Custom hand-drawn SVG icon set (no stock emojis except the country flags)
+- **Expansion budget treasury:** tap the budget pill to see your ledger and invest in advisors, translation, legal reviews, research, partnerships or a crisis reserve per city
+- **Lounge music + airport announcements:** calm terminal jazz generated live, with a chime and a spoken announcement every 3 minutes (toggle and volume in the Menu)
+- **Cabin-crew celebration:** a fanfare and a flight-attendant popup every time you clear a zone
+- **Mobile-first:** tap-to-preview zones, swipeable airport map, full-screen sheets, touch drag-and-drop, 44px tap targets
+- Save/continue, restart, classroom demo mode
 
 ## Files
 
 - `index.html`: page shell
 - `css/style.css`: all styling
-- `js/data.js`: game content (characters, missions, events); edit this to change texts
+- `js/data.js`: game content (characters, missions, events, investments, announcements, crew messages); edit this to change texts
+- `js/icons.js`: the custom icon set (`ic("name")`)
 - `js/game.js`: game engine, mini-games and screens
 - `PROMPT.md`: the original design brief
+- `PROMPT-UPDATE-2.md`: the brief for icons, mobile, budget, audio and celebrations
 
 *Numbers are simulated game rules. Cultures are described as tendencies, not facts about every person. Legal examples are simplified.*
