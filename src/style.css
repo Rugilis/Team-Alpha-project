@@ -8,3 +8,44 @@
 .exercise{border:1px solid #c8d6ca;border-radius:10px;background:#edf2e8;margin-top:1rem;padding:.8rem 1rem}.exercise summary{cursor:pointer;font-weight:800}.exercise p{margin:.65rem 0}.exercise-fields{display:grid;gap:.45rem;margin:.75rem 0}.exercise-fields label{display:grid;grid-template-columns:1fr minmax(0,1fr);align-items:center;gap:.6rem;font-size:.88rem}.exercise-fields select{width:100%;font:inherit;color:inherit;background:#fffcf4;border:1px solid #aebac0;border-radius:6px;padding:.45rem}.exercise-fields select:focus-visible{outline:2px solid #b47725}@media(max-width:530px){.exercise-fields label{grid-template-columns:1fr;gap:.2rem}}
 .airport-ready{filter:saturate(1.13)}.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}.confetti i{position:absolute;width:7px;height:12px;background:#a27dd3;opacity:0;animation:confetti 1.7s ease-out both}.confetti i:nth-child(3n){background:#f5ce70}.confetti i:nth-child(3n + 1){background:#63aa91}@keyframes confetti{10%{opacity:1}90%{opacity:.9}to{transform:translate(24px,150px) rotate(230deg);opacity:0}}
 .belt-bag{animation:luggage 3s linear infinite}@keyframes luggage{from{transform:translateX(-4px)}to{transform:translateX(21px)}}
+
+/* Signage, paper surfaces and a single accent keep the controls readable. */
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f3f1e9;--cream:#fffdf6;--ink:#203027;--line:#d6d7cd}
+.top{background:#1d302d;border-bottom:1px solid #536a60;min-height:62px}
+.top .brand{font-size:.84rem;letter-spacing:.045em}
+.logo{border-radius:4px;background:#d9e7d5;color:#264138}
+.top button{border-radius:5px}
+.top nav button{border-bottom:2px solid transparent}
+.top nav .current{border-bottom-color:#b9d1b3}
+h1,h2,h3{letter-spacing:-.025em}
+button{border-radius:5px}
+.primary{background:#285347;border-color:#285347}
+.primary:hover:not(:disabled){background:#183c34}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.35fr);align-items:center;min-height:0;border-radius:8px;box-shadow:none;background:#dbe7db;border-color:#b9cbbf}
+.hero-copy{pointer-events:auto;padding:clamp(1.3rem,4vw,4rem)}
+.hero .airport{position:static;width:100%;height:auto;mask-image:none;border-left:1px solid #b9cbbf}
+.hero h1{font-size:clamp(2.6rem,6.1vw,6.25rem);max-width:7ch;line-height:.96;letter-spacing:-.06em;margin:1.05rem 0;color:#203a36;text-shadow:none}
+.hero p{max-width:39ch;margin:0 0 1.15rem;font-size:1.04rem}
+.hero .boarding-status{background:#223b35;color:#fff4d8;border:0;border-radius:4px;padding:.52rem .7rem;font-size:.78rem;gap:.7rem;letter-spacing:.08em}
+.opening-options{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.7rem}
+.opening-options button{padding:.35rem 0;border:0;background:transparent;text-decoration:underline;text-underline-offset:.2em}
+.quick-start{margin-top:1rem;padding:1.2rem;background:var(--cream);border:1px solid var(--line);border-radius:6px}
+.quick-start li{margin:.5rem 0;line-height:1.5}.quick-start p{margin-bottom:0}
+.map-card,.side,.terminal,.detail{border-radius:7px;box-shadow:none}
+.map-caption h1{font-size:clamp(1.25rem,2.4vw,2.25rem);background:#f3f4df;padding:.36rem .55rem;border-radius:3px}
+.side h2{font-size:1.55rem}
+.board{border-radius:5px;background:#233b34}.board button,.flight-row{border-radius:2px;background:#2c463d}.board .selected,.board button:hover:not(:disabled){background:#446257}
+.flight-strip{border-radius:5px;background:#e5ebe0}
+.pill{border-radius:4px;background:#edf0e7}
+.next-action{display:flex;align-items:center;justify-content:space-between;gap:.85rem;flex-wrap:wrap;margin:.35rem 0 1rem;padding:.75rem 1rem;background:#edf2e8;border-left:3px solid #668f76}
+.next-action strong,.next-action span{display:block}.next-action span{font-size:.9rem;margin-top:.2rem}
+.crew-card{background:#faf8ef;border-color:#d9d9cf}
+.crew-card small{font-size:.77rem}
+.person-location{font-size:.85rem;color:#486457;font-weight:650;margin-bottom:.3rem}
+blockquote{background:#eeeae0;border-color:#8f9d86}
+.conversation{margin:0 0 1.25rem}.conversation summary{cursor:pointer;font-weight:650}.conversation .buttons{margin:.6rem 0}
+.choices button{background:#f6f3eb}.choices .selected{background:#dcebdd}
+.detail .micro{font-size:.92rem;margin-bottom:.7rem}
+.drop{font-size:.87rem;background:#faf9f2}
+@media(max-width:850px){.hero{grid-template-columns:1fr 1fr}.side>h2{grid-column:1/-1}.side>.board{grid-row:2/4}}
+@media(max-width:570px){.hero{grid-template-columns:1fr}.hero h1{max-width:none}.hero .airport{border:0;border-top:1px solid #b9cbbf}.hero-copy{padding:1.2rem}.side>.board{margin-bottom:1rem}.next-action button{width:100%}}
