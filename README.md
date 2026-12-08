@@ -1,20 +1,13 @@
-# Startup Airlines · Flight 025
+# Culture Airlines · Passport to Success
 
-A browser-based strategy game about leading a Lithuanian startup across Vilnius, Berlin and Madrid. Resolve 25 employee missions, earn boarding clearance and handle the final departure incidents using a limited action budget.
+An airport adventure about expanding a Lithuanian scheduling business into foreign markets. Investigate Tokyo, Berlin, Dubai, New York and Stockholm, then plan an entry into a fictional sixth market.
 
-## Run locally
+## Play
 
-```sh
-npm ci
-npm run dev
-```
+- **Browser build** — `npm ci`, then `npm run dev`. Run `npm run build` for the static production files in `dist/`.
+- **Offline** — open `offline/Culture-Airlines.html` in a browser. The file includes the game, artwork and styles. It runs without a server or a sign-in. Offline and hosted play store progress separately.
+- **Classroom demo** — select it on the opening screen to unlock every destination. No game account or external service is needed.
 
-Open the URL Vite prints. Use **Start game** for sequential progression or **Classroom demo** to jump to any terminal. Progress is stored on the current browser and device. Interventions can be dragged or selected using the keyboard. **New shift** restores basic operating resources when they run low.
+At each airport, interview five people, complete the terminal exercise, and use your notes to decide which business practices to keep, adapt or replace. Interviews and adaptations cost expansion credits. Settings offers one bridge grant per market in exchange for a temporary competitive setback.
 
-Run `npm run build` to type-check and create the static production build in `dist/`. The game runs without a backend, account or paid API.
-
-The readiness statistics are simulated game mechanics. Captain’s Lessons connect decisions to practical management concepts.
-
-## Play offline
-
-Download `offline/Flight-025.html` and open it in a regular browser. The file includes the game, artwork and styles. It runs without a server or a sign-in. Offline progress is stored separately from any hosted copy.
+The interviews, market data and Berlin compliance requirements are fictional. The scores are game mechanics, and pilot observations are specific to their scenario.
